@@ -33,7 +33,7 @@ public class OrderPlacedContractTests
     [Fact]
     public void Consumes_OrderPlaced_V1()
     {
-        var pact = Pact.V4("inventory-service", "order-service", new PactConfig
+        var pact = Pact.V3("inventory-service", "order-service", new PactConfig
         {
             PactDir = PactDir()
         }).WithMessageInteractions();
